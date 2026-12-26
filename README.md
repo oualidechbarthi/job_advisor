@@ -4,7 +4,6 @@ Un web service REST avec **Flask** qui compare un CV (PDF) avec une offre d'empl
 
 **Essayer le site :** https://oualidechbarthi.github.io/job_advisor/
 
-Le serveur gratuit s'endort après 15 minutes sans visite : la première comparaison peut prendre environ une minute.
 
 Mini-projet du cours « Web Services » (Pr R. Alaoui), EST Salé, Bachelor Big Data & Intelligence Artificielle.
 
