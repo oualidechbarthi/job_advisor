@@ -1,0 +1,6 @@
+# Everything needed to run the website
+-r requirements.txt
+# Downloads the job offers
+datasets
+# Works with tables
+pandas

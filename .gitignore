@@ -1,0 +1,8 @@
+# Virtual environment (each person creates their own)
+env/
+# Files created by Python
+__pycache__/
+# Job offers data: no license found, so it must not be shared
+*.parquet
+# CVs are private
+*.pdf
